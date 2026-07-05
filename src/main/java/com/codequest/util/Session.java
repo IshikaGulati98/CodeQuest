@@ -1,6 +1,6 @@
-package util;
+package com.codequest.util;
 
-import model.User;
+import com.codequest.model.User;
 
 public class Session {
 
